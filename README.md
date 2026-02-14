@@ -19,7 +19,7 @@ npm install -g dextor
 ## Usage
 
 ```bash
-detx <file.html> [options]
+dextor <file.html> [options]
 ```
 
 ### Options
@@ -35,13 +35,13 @@ detx <file.html> [options]
 
 ```bash
 # Analyze a landing page
-detx ./landing-page.html
+dextor ./landing-page.html
 
 # Specify output location
-detx ./product-page.html -o ./docs/design-system.md
+dextor ./product-page.html -o ./docs/design-system.md
 
 # Custom project name
-detx ./dashboard.html --name "Admin Dashboard"
+dextor ./dashboard.html --name "Admin Dashboard"
 ```
 
 ## What It Extracts

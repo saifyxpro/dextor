@@ -5,11 +5,11 @@
   "module": "src/index.ts",
   "type": "module",
   "bin": {
-    "detx": "src/index.ts"
+    "dextor": "src/index.ts"
   },
   "scripts": {
     "start": "bun run src/index.ts",
-    "detx": "bun run src/index.ts"
+    "dextor": "bun run src/index.ts"
   },
   "keywords": [
     "design-system",

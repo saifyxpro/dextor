@@ -22,7 +22,7 @@ const HELP_TEXT = `
   dextor v${VERSION} — Extract design system patterns from HTML files
 
   Usage:
-    detx <file> [options]
+    dextor <file> [options]
 
   Options:
     -o, --output <path>   Output file path (default: ./DESIGN_SYSTEM_REFERENCE.md)
@@ -31,9 +31,9 @@ const HELP_TEXT = `
     -v, --version         Show version
 
   Examples:
-    detx ./landing.html
-    detx ./page.html -o ./docs/reference.md
-    detx ./page.html --name "Product Landing"
+    dextor ./landing.html
+    dextor ./page.html -o ./docs/reference.md
+    dextor ./page.html --name "Product Landing"
 `;
 
 interface ParsedArgs {
