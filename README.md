@@ -4,11 +4,16 @@ Extract design system patterns from any HTML file into a structured Markdown ref
 
 Analyzes Tailwind CSS, custom styles, and semantic HTML to produce a complete design system document — colors, typography, spacing, animations, components, and more.
 
-## Install
+## Quick Install
 
 ```bash
-bun install
-bun link
+bun add -g dextor
+```
+
+Or with npm:
+
+```bash
+npm install -g dextor
 ```
 
 ## Usage
@@ -61,13 +66,6 @@ detx ./dashboard.html --name "Admin Dashboard"
 - **Design audit** — Quickly understand the patterns in an existing product
 - **Skill training** — Feed the output into AI skills for design-aware code generation
 - **Reference docs** — Create searchable design references by product, category, or style
-
-## Publish
-
-```bash
-npm login
-bun publish
-```
 
 ## License
 
