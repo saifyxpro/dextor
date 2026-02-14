@@ -1,0 +1,41 @@
+{
+  "name": "dextor",
+  "version": "0.1.0",
+  "description": "Extract design system patterns from HTML files into structured Markdown references — colors, typography, spacing, animations, components",
+  "module": "src/index.ts",
+  "type": "module",
+  "bin": {
+    "detx": "src/index.ts"
+  },
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "detx": "bun run src/index.ts"
+  },
+  "keywords": [
+    "design-system",
+    "design-tokens",
+    "html-analyzer",
+    "css-analyzer",
+    "tailwind",
+    "ui-design",
+    "style-guide",
+    "color-palette",
+    "typography",
+    "component-patterns",
+    "design-extraction",
+    "frontend-tools",
+    "web-design",
+    "design-audit",
+    "cli"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "node-html-parser": "^7.0.2"
+  }
+}
